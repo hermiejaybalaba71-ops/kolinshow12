@@ -1,0 +1,653 @@
+[
+  {
+    "bucket": "support-documents",
+    "path": "143/support_documents/1795690095744_BARANGAY.png",
+    "size": 96501,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:51.611Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "144/support_documents/1795690105992_BARANGAY.png",
+    "size": 94542,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:52.501Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "145/support_documents/1795690116050_BARANGAY.png",
+    "size": 95576,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:53.468Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "146/support_documents/1795690127297_BARANGAY.png",
+    "size": 93397,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:54.557Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "147/support_documents/1795690138157_BARANGAY.png",
+    "size": 98147,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:55.538Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "148/support_documents/1795690149252_BARANGAY.png",
+    "size": 95820,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:56.621Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "149/support_documents/1795690159344_BARANGAY.png",
+    "size": 97529,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:57.691Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "150/support_documents/1795690169874_BARANGAY.png",
+    "size": 97380,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:58.643Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "151/support_documents/1795690179544_BARANGAY.png",
+    "size": 96250,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:04:59.842Z"
+  },
+  {
+    "bucket": "support-documents",
+    "path": "152/support_documents/1795690190361_BARANGAY.png",
+    "size": 97141,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T15:05:00.914Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "128/ITR/1795689842881_ITR_p1.png",
+    "size": 456640,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:22:56.928Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "128/ITR/1795689842882_ITR_p2.png",
+    "size": 424342,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:01.170Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "129/ITR/1795689953312_ITR_p1.png",
+    "size": 457034,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:06.303Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "129/ITR/1795689953313_ITR_p2.png",
+    "size": 423659,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:10.989Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "130/ITR/1795689965816_ITR_p1.png",
+    "size": 456781,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:15.099Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "130/ITR/1795689965817_ITR_p2.png",
+    "size": 423770,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:18.270Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "131/ITR/1795689975446_ITR_p1.png",
+    "size": 457969,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:21.681Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "131/ITR/1795689975447_ITR_p2.png",
+    "size": 423830,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:25.249Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "132/ITR/1795689985542_ITR_p1.png",
+    "size": 457884,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:29.378Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "132/ITR/1795689985543_ITR_p2.png",
+    "size": 424400,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:32.023Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "133/ITR/1795689995000_ITR_p1.png",
+    "size": 458784,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:35.498Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "133/ITR/1795689995001_ITR_p2.png",
+    "size": 424969,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:38.686Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "134/ITR/1795690004173_ITR_p1.png",
+    "size": 456006,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:45.019Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "134/ITR/1795690004174_ITR_p2.png",
+    "size": 423179,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:48.021Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "135/ITR/1795690013832_ITR_p1.png",
+    "size": 456153,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:51.714Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "135/ITR/1795690013833_ITR_p2.png",
+    "size": 423938,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:54.680Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "136/ITR/1795690024737_ITR_p1.png",
+    "size": 457096,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:23:58.751Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "136/ITR/1795690024738_ITR_p2.png",
+    "size": 423174,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:02.057Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "137/ITR/1795690034025_ITR_p1.png",
+    "size": 456149,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:05.500Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "137/ITR/1795690034026_ITR_p2.png",
+    "size": 423730,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:08.303Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "138/ITR/1795690045104_ITR_p1.png",
+    "size": 455828,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:12.524Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "138/ITR/1795690045105_ITR_p2.png",
+    "size": 423164,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:16.866Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "139/ITR/1795690055676_ITR_p1.png",
+    "size": 458104,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:20.529Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "139/ITR/1795690055677_ITR_p2.png",
+    "size": 424593,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:24.579Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "140/ITR/1795690066113_ITR_p1.png",
+    "size": 457937,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:27.821Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "140/ITR/1795690066114_ITR_p2.png",
+    "size": 424192,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:30.950Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "141/ITR/1795690075875_ITR_p1.png",
+    "size": 454721,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:35.641Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "141/ITR/1795690075876_ITR_p2.png",
+    "size": 423958,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:39.056Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "142/ITR/1795690085747_ITR_p1.png",
+    "size": 455507,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:42.447Z"
+  },
+  {
+    "bucket": "itr-documents",
+    "path": "142/ITR/1795690085748_ITR_p2.png",
+    "size": 423239,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-27T14:24:46.368Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "models/scholarship_rf_model.joblib",
+    "size": 103904,
+    "mimetype": "application/octet-stream",
+    "updated_at": "2026-11-27T15:28:02.426Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Admin-STAFF-admin1_p1.png",
+    "size": 458829,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:40.601Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Admin-STAFF-admin1_p2.png",
+    "size": 421331,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:42.173Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Agbonisa-2023-10200_p1.png",
+    "size": 454657,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:43.973Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Agbonisa-2023-10200_p2.png",
+    "size": 420231,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:45.036Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Brian-2023-01146_p1.png",
+    "size": 455552,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:46.122Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Brian-2023-01146_p2.png",
+    "size": 420379,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:47.208Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Cabugatan-2024-01172_p1.png",
+    "size": 461988,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:48.975Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Cabugatan-2024-01172_p2.png",
+    "size": 422941,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:50.532Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2022-00668_p1.png",
+    "size": 462136,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:51.982Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2022-00668_p2.png",
+    "size": 421704,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:53.208Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2023-00302_p1.png",
+    "size": 458852,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:54.360Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2023-00302_p2.png",
+    "size": 421830,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:55.574Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2026-00268_p1.png",
+    "size": 457707,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:56.955Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Capadiso-2026-00268_p2.png",
+    "size": 420775,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:58.096Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Ched-STAFF-ched1_p1.png",
+    "size": 450889,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:01:59.478Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Ched-STAFF-ched1_p2.png",
+    "size": 417856,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:00.584Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Dangin-2023-02451_p1.png",
+    "size": 457685,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:01.759Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Dangin-2023-02451_p2.png",
+    "size": 420297,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:03.167Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Dasaan-2026-03265_p1.png",
+    "size": 457003,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:05.003Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Dasaan-2026-03265_p2.png",
+    "size": 421206,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:06.414Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Duhaylungsod-2023-0235_p1.png",
+    "size": 458799,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:07.953Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Duhaylungsod-2023-0235_p2.png",
+    "size": 421676,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:09.426Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Estenzo-2025-00483_p1.png",
+    "size": 455149,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:10.822Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Estenzo-2025-00483_p2.png",
+    "size": 419491,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:12.273Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Faculty-STAFF-faculty1_p1.png",
+    "size": 456308,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:13.566Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Faculty-STAFF-faculty1_p2.png",
+    "size": 420223,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:14.806Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Hapinat-2023-00891_p1.png",
+    "size": 459933,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:16.217Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Hapinat-2023-00891_p2.png",
+    "size": 421562,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:17.420Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Manaytay-2023-10401_p1.png",
+    "size": 458922,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:18.529Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Manaytay-2023-10401_p2.png",
+    "size": 421059,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:19.634Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Mondejar-2017-00004_p1.png",
+    "size": 458031,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:20.603Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Mondejar-2017-00004_p2.png",
+    "size": 421856,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:21.693Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Nadayag-2026-02141_p1.png",
+    "size": 454928,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:22.941Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Nadayag-2026-02141_p2.png",
+    "size": 421112,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:23.924Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Olimba-2026-01849_p1.png",
+    "size": 453132,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:25.529Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Olimba-2026-01849_p2.png",
+    "size": 420289,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:26.695Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Pajara-2026-00589_p1.png",
+    "size": 454453,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:27.934Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Pajara-2026-00589_p2.png",
+    "size": 420329,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:28.942Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Tangnob-2023-021234_p1.png",
+    "size": 460512,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:30.189Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Tangnob-2023-021234_p2.png",
+    "size": 421179,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:31.211Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Telmoso-2024-01664_p1.png",
+    "size": 460472,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:32.407Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Telmoso-2024-01664_p2.png",
+    "size": 422350,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:33.776Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/test-2023-00231_p1.png",
+    "size": 459335,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:35.159Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/test-2023-00231_p2.png",
+    "size": 421376,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:36.409Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Tumalak-2023-07897_p1.png",
+    "size": 457003,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:38.098Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Tumalak-2023-07897_p2.png",
+    "size": 421045,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:39.210Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Villanueva-2024-00185_p1.png",
+    "size": 460912,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:40.553Z"
+  },
+  {
+    "bucket": "training-data",
+    "path": "SYNTHETIC-TRAINING-ONLY/ITR-samples/Villanueva-2024-00185_p2.png",
+    "size": 421338,
+    "mimetype": "image/png",
+    "updated_at": "2026-11-07T04:02:41.476Z"
+  },
+  {
+    "bucket": "imported-sheets",
+    "path": "applications/c9becc13-395e-424d-9a3e-516a78ba3c0b-cleaned_scholarship_applicant.csv",
+    "size": 673985,
+    "mimetype": "text/csv",
+    "updated_at": "2026-10-29T17:17:55.918Z"
+  },
+  {
+    "bucket": "imported-sheets",
+    "path": "applications/c9becc13-395e-424d-9a3e-516a78ba3c0b-cleaned_scholarship_applicant.csv.json",
+    "size": 2054203,
+    "mimetype": "application/json",
+    "updated_at": "2026-10-29T17:17:57.737Z"
+  },
+  {
+    "bucket": "imported-sheets",
+    "path": "approvals/spc_approved_grantees_masterlist.csv",
+    "size": 203982,
+    "mimetype": "text/csv",
+    "updated_at": "2026-10-29T13:54:06.383Z"
+  },
+  {
+    "bucket": "imported-sheets",
+    "path": "approvals/spc_approved_grantees_masterlist.csv.json",
+    "size": 462350,
+    "mimetype": "application/json",
+    "updated_at": "2026-10-29T13:54:07.594Z"
+  }
+]

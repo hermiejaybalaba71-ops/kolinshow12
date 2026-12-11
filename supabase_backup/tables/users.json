@@ -1,0 +1,272 @@
+[
+  {
+    "user_id": 203,
+    "username": "demo202400021",
+    "role": "Student",
+    "email": "202400021@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:49:05.810211+00:00",
+    "auth_user_id": "90d20f05-2920-43a5-94b2-8f26c201ec53"
+  },
+  {
+    "user_id": 51,
+    "username": "test.ched1",
+    "role": "CHED",
+    "email": "test.ched1@gmail.com",
+    "status": "Active",
+    "created_at": "2026-09-24T13:13:35.530678+00:00",
+    "auth_user_id": "a36eb7e9-a90c-4388-83ef-6ecbcdff6145"
+  },
+  {
+    "user_id": 52,
+    "username": "test.admin1",
+    "role": "Admin",
+    "email": "test.admin1@gmail.com",
+    "status": "Active",
+    "created_at": "2026-09-24T13:13:35.737937+00:00",
+    "auth_user_id": "dc8fb43e-51ef-4f28-961a-825f01c76117"
+  },
+  {
+    "user_id": 53,
+    "username": "test.faculty1",
+    "role": "Faculty",
+    "email": "test.faculty1@gmail.com",
+    "status": "Active",
+    "created_at": "2026-09-24T13:13:35.920018+00:00",
+    "auth_user_id": "807a12b7-d1a8-47c9-974e-b78e8a2e43e1"
+  },
+  {
+    "user_id": 204,
+    "username": "demo202400022",
+    "role": "Student",
+    "email": "202400022@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:49:15.758286+00:00",
+    "auth_user_id": "2e85df87-eba7-45f1-8ba8-4a044ef91b04"
+  },
+  {
+    "user_id": 147,
+    "username": "sir mark",
+    "role": "Faculty",
+    "email": "mark@gmail.com",
+    "status": "Active",
+    "created_at": "2026-11-07T09:25:41.650998+00:00",
+    "auth_user_id": "7cb70bc5-d58d-40e8-8693-ff5156c908a4"
+  },
+  {
+    "user_id": 205,
+    "username": "demo202400023",
+    "role": "Student",
+    "email": "202400023@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:49:26.462499+00:00",
+    "auth_user_id": "9879606a-13eb-4ebf-b7bd-96875a026160"
+  },
+  {
+    "user_id": 169,
+    "username": "faculty7",
+    "role": "Faculty",
+    "email": "faculty7@gmail.com",
+    "status": "Active",
+    "created_at": "2026-11-22T11:41:41.626034+00:00",
+    "auth_user_id": "7eb59268-df36-48b2-8b10-083c2731f3f7"
+  },
+  {
+    "user_id": 183,
+    "username": "demo202400001",
+    "role": "Student",
+    "email": "202400001@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:42:29.015918+00:00",
+    "auth_user_id": "936387f9-d6b1-4fc3-8ea7-0ada8f402d24"
+  },
+  {
+    "user_id": 184,
+    "username": "demo202400002",
+    "role": "Student",
+    "email": "202400002@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:45:49.734339+00:00",
+    "auth_user_id": "c56c5023-0569-45cf-86d2-8d89ba0df074"
+  },
+  {
+    "user_id": 185,
+    "username": "demo202400003",
+    "role": "Student",
+    "email": "202400003@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:45:59.595901+00:00",
+    "auth_user_id": "e0e4fdd5-9505-4051-aaca-0af76b25117f"
+  },
+  {
+    "user_id": 186,
+    "username": "demo202400004",
+    "role": "Student",
+    "email": "202400004@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:46:11.93021+00:00",
+    "auth_user_id": "f5542c3e-5c2a-4dea-a585-cb4bf2eee863"
+  },
+  {
+    "user_id": 187,
+    "username": "demo202400005",
+    "role": "Student",
+    "email": "202400005@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:46:22.01533+00:00",
+    "auth_user_id": "20babf99-6a6a-4ab0-bde8-4583e09b6fc0"
+  },
+  {
+    "user_id": 188,
+    "username": "demo202400006",
+    "role": "Student",
+    "email": "202400006@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:46:31.755255+00:00",
+    "auth_user_id": "2ce90e8d-c608-4a79-b131-09813754dae1"
+  },
+  {
+    "user_id": 189,
+    "username": "demo202400007",
+    "role": "Student",
+    "email": "202400007@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:46:40.893437+00:00",
+    "auth_user_id": "3f172e2d-857d-4946-999a-3c432ba37e46"
+  },
+  {
+    "user_id": 190,
+    "username": "demo202400008",
+    "role": "Student",
+    "email": "202400008@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:46:50.408218+00:00",
+    "auth_user_id": "7775727c-431c-4acf-80e3-49c4380681a8"
+  },
+  {
+    "user_id": 191,
+    "username": "demo202400009",
+    "role": "Student",
+    "email": "202400009@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:01.320135+00:00",
+    "auth_user_id": "0c04ced5-4b5c-4d82-8474-f66b1fc364aa"
+  },
+  {
+    "user_id": 192,
+    "username": "demo202400010",
+    "role": "Student",
+    "email": "202400010@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:10.611003+00:00",
+    "auth_user_id": "110ff981-a56e-4917-afca-9b7e391626f7"
+  },
+  {
+    "user_id": 193,
+    "username": "demo202400011",
+    "role": "Student",
+    "email": "202400011@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:20.798384+00:00",
+    "auth_user_id": "2cf764e7-23d9-4e0d-999b-6c93589eb959"
+  },
+  {
+    "user_id": 194,
+    "username": "demo202400012",
+    "role": "Student",
+    "email": "202400012@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:32.065932+00:00",
+    "auth_user_id": "edd8a1a3-dea2-4c36-865d-4a6073f5fdb0"
+  },
+  {
+    "user_id": 195,
+    "username": "demo202400013",
+    "role": "Student",
+    "email": "202400013@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:42.767311+00:00",
+    "auth_user_id": "40747037-c4a0-4368-98fa-dc73ca14599f"
+  },
+  {
+    "user_id": 196,
+    "username": "demo202400014",
+    "role": "Student",
+    "email": "202400014@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:47:52.130143+00:00",
+    "auth_user_id": "6650a2cf-2f4c-4ac0-96f0-7a8620bd472e"
+  },
+  {
+    "user_id": 197,
+    "username": "demo202400015",
+    "role": "Student",
+    "email": "202400015@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:02.148476+00:00",
+    "auth_user_id": "a6eb63bf-2d1a-4d44-ace0-1dca78b6283b"
+  },
+  {
+    "user_id": 198,
+    "username": "demo202400016",
+    "role": "Student",
+    "email": "202400016@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:12.012117+00:00",
+    "auth_user_id": "c1356235-a6d5-412a-9a9c-84a4d3219206"
+  },
+  {
+    "user_id": 199,
+    "username": "demo202400017",
+    "role": "Student",
+    "email": "202400017@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:22.653622+00:00",
+    "auth_user_id": "fc280e39-53fc-4a60-9ecf-a532a0ddcd49"
+  },
+  {
+    "user_id": 200,
+    "username": "demo202400018",
+    "role": "Student",
+    "email": "202400018@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:32.533947+00:00",
+    "auth_user_id": "ba5d5b72-5a3a-4364-8d5f-65778161b168"
+  },
+  {
+    "user_id": 201,
+    "username": "demo202400019",
+    "role": "Student",
+    "email": "202400019@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:43.024221+00:00",
+    "auth_user_id": "58550d53-4010-4235-8129-48c33714c5e0"
+  },
+  {
+    "user_id": 202,
+    "username": "demo202400020",
+    "role": "Student",
+    "email": "202400020@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:48:54.689977+00:00",
+    "auth_user_id": "8f581d3b-bb6f-44b5-b9d4-fba5c9ad4659"
+  },
+  {
+    "user_id": 206,
+    "username": "demo202400024",
+    "role": "Student",
+    "email": "202400024@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:49:36.047129+00:00",
+    "auth_user_id": "8beed886-4409-486d-82a5-6deb8cbd5d6e"
+  },
+  {
+    "user_id": 207,
+    "username": "demo202400025",
+    "role": "Student",
+    "email": "202400025@student.example.test",
+    "status": "Active",
+    "created_at": "2026-11-26T10:49:46.95378+00:00",
+    "auth_user_id": "aea792f5-28ae-42d0-a1d4-06b466c7279c"
+  }
+]

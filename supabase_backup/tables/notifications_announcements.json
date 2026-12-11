@@ -1,0 +1,68 @@
+[
+  {
+    "notification_id": 221,
+    "student_id": 131,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:46:21.627718+00:00",
+    "status": "Unread",
+    "user_id": 186,
+    "recipient_role": "Student"
+  },
+  {
+    "notification_id": 226,
+    "student_id": 151,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:49:46.568276+00:00",
+    "status": "Unread",
+    "user_id": 206,
+    "recipient_role": "Student"
+  },
+  {
+    "notification_id": 222,
+    "student_id": 135,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:47:00.9557+00:00",
+    "status": "Unread",
+    "user_id": 190,
+    "recipient_role": "Student"
+  },
+  {
+    "notification_id": 223,
+    "student_id": 139,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:47:42.337036+00:00",
+    "status": "Unread",
+    "user_id": 194,
+    "recipient_role": "Student"
+  },
+  {
+    "notification_id": 224,
+    "student_id": 143,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:48:22.216809+00:00",
+    "status": "Unread",
+    "user_id": 198,
+    "recipient_role": "Student"
+  },
+  {
+    "notification_id": 225,
+    "student_id": 147,
+    "title": "Early Warning - Below 93% Maintaining Grade",
+    "message": "Simulated database GPA 2.00 on the 1.00–5.00 scale converts to 75.0% using ((5 − GPA) / 4) × 100, which is below the 93% CHED maintaining-grade requirement (GPA must be 1.28 or better). Source: Simulated database GPA (1.00–5.00 scale). Early intervention is recommended before final grades are posted; applications to CHED programs requiring the 93% maintaining grade are blocked while this alert is active. Please coordinate with your faculty adviser / Scholarship Office.",
+    "notification_type": "Warning",
+    "date_sent": "2026-11-26T10:49:05.444695+00:00",
+    "status": "Unread",
+    "user_id": 202,
+    "recipient_role": "Student"
+  }
+]
