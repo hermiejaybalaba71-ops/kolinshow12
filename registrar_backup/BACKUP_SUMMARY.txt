@@ -1,0 +1,7 @@
+Registrar backup: 2026-11-28T19:02:07
+URL: https://zcnqxuydwagecdvitdva.supabase.co
+
+registrar_enrollment: 28 rows
+registrar_student_gpa: 26 rows
+registrar_student_subjects: 208 rows
+registrar_students: 26 rows

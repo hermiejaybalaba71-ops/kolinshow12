@@ -1,0 +1,25 @@
+Supabase backup created: 2026-11-28T18:42:05
+Project source: C:\Users\Administrator\Downloads\capstone_1-5-main
+Backup folder: C:\Users\Administrator\Downloads\capstone_1-5-main_BACKUP_20261128_184134
+Supabase URL: https://pifsplvkezlelahnxocz.supabase.co
+
+Schema definitions exported: 12
+
+TABLE ROW COUNTS
+  ched_form_input: 100
+  early_warning_alerts: 6
+  faculty_interventions: 6
+  notifications_announcements: 6
+  ranking_result: 25
+  scholarship_applications: 100
+  scholarship_approval: 0
+  scholarship_programs: 4
+  student_accounts: 25
+  support_academic_records: 0
+  support_documents: 40
+  users: 30
+Storage bucket support-documents: 10 objects, 10 downloaded
+Storage bucket academic-records: 0 objects, 0 downloaded
+Storage bucket itr-documents: 30 objects, 30 downloaded
+Storage bucket training-data: 49 objects, 49 downloaded
+Storage bucket imported-sheets: 4 objects, 4 downloaded

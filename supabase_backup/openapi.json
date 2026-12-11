@@ -1,0 +1,5041 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "",
+    "title": "standard public schema",
+    "version": "14.18"
+  },
+  "host": "pifsplvkezlelahnxocz.supabase.co:443",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "produces": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "produces": [
+          "application/openapi+json",
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "summary": "OpenAPI description (this document)",
+        "tags": [
+          "Introspection"
+        ]
+      }
+    },
+    "/users": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.username"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.auth_user_id"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/users"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.users"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.username"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.auth_user_id"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.username"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.auth_user_id"
+          },
+          {
+            "$ref": "#/parameters/body.users"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      }
+    },
+    "/support_documents": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.file_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.upload_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verification_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.notes"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/support_documents"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "support_documents"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.support_documents"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "support_documents"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.file_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.upload_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verification_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.notes"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "support_documents"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.document_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.file_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.upload_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verification_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.verified_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_documents.notes"
+          },
+          {
+            "$ref": "#/parameters/body.support_documents"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "support_documents"
+        ]
+      }
+    },
+    "/early_warning_alerts": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.average_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.risk_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.projected_final_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.intervention_status"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/early_warning_alerts"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "early_warning_alerts"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.early_warning_alerts"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "early_warning_alerts"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.average_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.risk_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.projected_final_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.intervention_status"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "early_warning_alerts"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.average_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.risk_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.warning_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.projected_final_grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.early_warning_alerts.intervention_status"
+          },
+          {
+            "$ref": "#/parameters/body.early_warning_alerts"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "early_warning_alerts"
+        ]
+      }
+    },
+    "/ched_form_input": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ched_form_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.complete_program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.father_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.mother_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.street_barangay"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.zipcode"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.disability"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.contact_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.email_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.indigenous_people_group"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.income_tax_return"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.annual_income_family"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/ched_form_input"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "ched_form_input"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.ched_form_input"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "ched_form_input"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ched_form_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.complete_program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.father_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.mother_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.street_barangay"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.zipcode"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.disability"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.contact_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.email_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.indigenous_people_group"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.income_tax_return"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.annual_income_family"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "ched_form_input"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ched_form_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.complete_program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.father_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.mother_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.street_barangay"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.zipcode"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.disability"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.contact_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.email_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.indigenous_people_group"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.income_tax_return"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.annual_income_family"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ched_form_input.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.ched_form_input"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "ched_form_input"
+        ]
+      }
+    },
+    "/notifications_announcements": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.date_sent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.recipient_role"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/notifications_announcements"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "notifications_announcements"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.notifications_announcements"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "notifications_announcements"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.date_sent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.recipient_role"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "notifications_announcements"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.notification_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.date_sent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.notifications_announcements.recipient_role"
+          },
+          {
+            "$ref": "#/parameters/body.notifications_announcements"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "notifications_announcements"
+        ]
+      }
+    },
+    "/ranking_result": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.priority_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.prediction_result"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.generated_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.declared_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_used"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_need_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.details"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.model_version"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.program_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.reviewed_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.override_reason"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.tie_break_used"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/ranking_result"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "ranking_result"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.ranking_result"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "ranking_result"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.priority_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.prediction_result"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.generated_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.declared_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_used"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_need_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.details"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.model_version"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.program_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.reviewed_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.override_reason"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.tie_break_used"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "ranking_result"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.priority_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ranking_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.prediction_result"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.generated_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.declared_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_used"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.income_need_pct"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.ocr_match_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_score"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.details"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.itr_name_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.model_version"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.program_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.rank_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.reviewed_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.override_reason"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.ranking_result.tie_break_used"
+          },
+          {
+            "$ref": "#/parameters/body.ranking_result"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "ranking_result"
+        ]
+      }
+    },
+    "/faculty_interventions": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.faculty_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.action_taken"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.outcome"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/faculty_interventions"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Faculty 3.0 Intervention to Students - who sent what support to which at-risk student and the outcome.",
+        "tags": [
+          "faculty_interventions"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.faculty_interventions"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Faculty 3.0 Intervention to Students - who sent what support to which at-risk student and the outcome.",
+        "tags": [
+          "faculty_interventions"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.faculty_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.action_taken"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.outcome"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Faculty 3.0 Intervention to Students - who sent what support to which at-risk student and the outcome.",
+        "tags": [
+          "faculty_interventions"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.warning_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.faculty_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.action_taken"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.intervention_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.outcome"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.faculty_interventions.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.faculty_interventions"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Faculty 3.0 Intervention to Students - who sent what support to which at-risk student and the outcome.",
+        "tags": [
+          "faculty_interventions"
+        ]
+      }
+    },
+    "/scholarship_programs": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requirements"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.application_form_fields"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.deadline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.slots"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.cutoff_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.tie_break_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.ranking_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requires_93_maintaining_grade"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/scholarship_programs"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "scholarship_programs"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.scholarship_programs"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "scholarship_programs"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requirements"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.application_form_fields"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.deadline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.slots"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.cutoff_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.tie_break_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.ranking_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requires_93_maintaining_grade"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_programs"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.scholarship_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requirements"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.application_form_fields"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.deadline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.slots"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.cutoff_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.tie_break_rule"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.ranking_basis"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_programs.requires_93_maintaining_grade"
+          },
+          {
+            "$ref": "#/parameters/body.scholarship_programs"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_programs"
+        ]
+      }
+    },
+    "/student_accounts": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.account_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/student_accounts"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "student_accounts"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.student_accounts"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "student_accounts"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.account_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "student_accounts"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.account_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.student_accounts.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.student_accounts"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "student_accounts"
+        ]
+      }
+    },
+    "/scholarship_approval": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validated_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_remarks"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/scholarship_approval"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "scholarship_approval"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.scholarship_approval"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "scholarship_approval"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validated_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_remarks"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_approval"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.approval_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approved_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validated_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_approval_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.ched_remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_approval.validation_remarks"
+          },
+          {
+            "$ref": "#/parameters/body.scholarship_approval"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_approval"
+        ]
+      }
+    },
+    "/scholarship_applications": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_data"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_extracted_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_name_match"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_confidence"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_processed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.needs_manual_review"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/scholarship_applications"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "scholarship_applications"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.scholarship_applications"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "scholarship_applications"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_data"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_extracted_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_name_match"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_confidence"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_processed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.needs_manual_review"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_applications"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.scholarship_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_data"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.application_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.remarks"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_extracted_income"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_name_match"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_confidence"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.ocr_processed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.scholarship_applications.needs_manual_review"
+          },
+          {
+            "$ref": "#/parameters/body.scholarship_applications"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "scholarship_applications"
+        ]
+      }
+    },
+    "/support_academic_records": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.record_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.applicant_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.shs_gwa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.college_gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.proof_image_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/support_academic_records"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "support_academic_records"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.support_academic_records"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "support_academic_records"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.record_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.applicant_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.shs_gwa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.college_gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.proof_image_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "support_academic_records"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.record_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.applicant_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.shs_gwa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.college_gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.proof_image_path"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.support_academic_records.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.support_academic_records"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "support_academic_records"
+        ]
+      }
+    },
+    "/rpc/is_staff": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_staff"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_staff"
+        ]
+      }
+    },
+    "/rpc/current_user_id": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_user_id"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_user_id"
+        ]
+      }
+    },
+    "/rpc/is_faculty": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_faculty"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_faculty"
+        ]
+      }
+    },
+    "/rpc/check_registration_availability": {
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "p_email": {
+                  "format": "text",
+                  "type": "string"
+                },
+                "p_student_number": {
+                  "format": "text",
+                  "type": "string"
+                },
+                "p_username": {
+                  "format": "text",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "p_email",
+                "p_username",
+                "p_student_number"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) check_registration_availability"
+        ]
+      }
+    },
+    "/rpc/current_user_role": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_user_role"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_user_role"
+        ]
+      }
+    },
+    "/rpc/current_student_id": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_student_id"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) current_student_id"
+        ]
+      }
+    },
+    "/rpc/is_admin": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_admin"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_admin"
+        ]
+      }
+    },
+    "/rpc/is_ched": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_ched"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_ched"
+        ]
+      }
+    },
+    "/rpc/is_student": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_student"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_student"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "users": {
+      "required": [
+        "user_id",
+        "username",
+        "role",
+        "email",
+        "status",
+        "created_at"
+      ],
+      "properties": {
+        "user_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "username": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "role": {
+          "default": "Student",
+          "enum": [
+            "Student",
+            "Faculty",
+            "CHED",
+            "Admin"
+          ],
+          "format": "public.user_role",
+          "type": "string"
+        },
+        "email": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "status": {
+          "default": "Active",
+          "enum": [
+            "Active",
+            "Inactive"
+          ],
+          "format": "public.account_status",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "auth_user_id": {
+          "format": "uuid",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "support_documents": {
+      "required": [
+        "document_id",
+        "application_id",
+        "document_type",
+        "file_path",
+        "upload_date",
+        "verification_status"
+      ],
+      "properties": {
+        "document_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "application_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_applications.application_id`.<fk table='scholarship_applications' column='application_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "document_type": {
+          "enum": [
+            "COR",
+            "Valid ID",
+            "Signature Form",
+            "ITR",
+            "COE",
+            "Payslip",
+            "Certificate of Indigency",
+            "BIR Certificate of No Income / Tax Exemption",
+            "Payslip / Payroll",
+            "4Ps ID / DSWD Listahanan"
+          ],
+          "format": "public.document_type_enum",
+          "type": "string"
+        },
+        "file_path": {
+          "description": "Private Supabase Storage object path only - never details. Signed URLs are issued server-side.",
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "upload_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "student_id": {
+          "format": "int64",
+          "type": "integer"
+        },
+        "verification_status": {
+          "default": "Pending",
+          "format": "text",
+          "type": "string"
+        },
+        "verified_by": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "verified_at": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "notes": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "early_warning_alerts": {
+      "required": [
+        "warning_id",
+        "student_id",
+        "warning_date",
+        "status",
+        "grade_source",
+        "grading_period",
+        "intervention_status"
+      ],
+      "properties": {
+        "warning_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `student_accounts.student_id`.<fk table='student_accounts' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "gpa": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "average_grade": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "risk_level": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "warning_message": {
+          "format": "text",
+          "type": "string"
+        },
+        "warning_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "status": {
+          "default": "Active",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "grade_source": {
+          "default": "Simulated RIS - faculty-encoded Prelim / Midterm / Semi-final / Final grades",
+          "description": "Simulated RIS grades encoded by faculty for all four grading periods (not a posted final grade).",
+          "format": "text",
+          "type": "string"
+        },
+        "grading_period": {
+          "default": "Prelim",
+          "description": "Prelim / Midterm / Semi-final / Final - the first RIS period that fell below 93%.",
+          "format": "text",
+          "type": "string"
+        },
+        "projected_final_grade": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "intervention_status": {
+          "default": "Pending",
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "ched_form_input": {
+      "required": [
+        "ched_form_id",
+        "application_id",
+        "student_id",
+        "last_name",
+        "given_name",
+        "sex",
+        "created_at"
+      ],
+      "properties": {
+        "ched_form_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "application_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_applications.application_id`.<fk table='scholarship_applications' column='application_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "last_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "given_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "ext_name": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "middle_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "sex": {
+          "enum": [
+            "Male",
+            "Female"
+          ],
+          "format": "public.sex_type",
+          "type": "string"
+        },
+        "birthdate": {
+          "format": "date",
+          "type": "string"
+        },
+        "complete_program_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "year_level": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "father_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "mother_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "street_barangay": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "zipcode": {
+          "format": "character varying",
+          "maxLength": 10,
+          "type": "string"
+        },
+        "disability": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "contact_number": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "email_address": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "indigenous_people_group": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "income_tax_return": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "annual_income_family": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "notifications_announcements": {
+      "required": [
+        "notification_id",
+        "student_id",
+        "title",
+        "message",
+        "notification_type",
+        "date_sent",
+        "status"
+      ],
+      "properties": {
+        "notification_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `student_accounts.student_id`.<fk table='student_accounts' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "title": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "message": {
+          "format": "text",
+          "type": "string"
+        },
+        "notification_type": {
+          "enum": [
+            "Announcement",
+            "Status Update",
+            "Warning",
+            "Scholarship"
+          ],
+          "format": "public.notification_type",
+          "type": "string"
+        },
+        "date_sent": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "status": {
+          "default": "Unread",
+          "enum": [
+            "Read",
+            "Unread"
+          ],
+          "format": "public.read_status",
+          "type": "string"
+        },
+        "user_id": {
+          "description": "Recipient user (student, faculty, admin or CHED). student_id is kept only for legacy rows.\n\nNote:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "recipient_role": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "ranking_result": {
+      "required": [
+        "ranking_id",
+        "application_id",
+        "generated_date"
+      ],
+      "properties": {
+        "ranking_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "application_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_applications.application_id`.<fk table='scholarship_applications' column='application_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "priority_score": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ranking_position": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "prediction_result": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "generated_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "declared_income": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ocr_income": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ocr_match_pct": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "income_used": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "income_need_pct": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ocr_match_score": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "rank_score": {
+          "description": "RF priority + income need + ITR/OCR match",
+          "format": "numeric",
+          "type": "number"
+        },
+        "itr_status": {
+          "description": "verified | mismatch | unreadable | no_itr",
+          "format": "text",
+          "type": "string"
+        },
+        "details": {
+          "format": "jsonb"
+        },
+        "itr_name": {
+          "format": "text",
+          "type": "string"
+        },
+        "itr_name_status": {
+          "format": "text",
+          "type": "string"
+        },
+        "model_version": {
+          "description": "Model id / version that produced this rank - required for reproducibility.",
+          "format": "text",
+          "type": "string"
+        },
+        "program_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_programs.scholarship_id`.<fk table='scholarship_programs' column='scholarship_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "rank_basis": {
+          "format": "text",
+          "type": "string"
+        },
+        "reviewed_by": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "override_reason": {
+          "description": "Reason a human reviewer moved a candidate away from the model recommendation.",
+          "format": "text",
+          "type": "string"
+        },
+        "tie_break_used": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "faculty_interventions": {
+      "description": "Faculty 3.0 Intervention to Students - who sent what support to which at-risk student and the outcome.",
+      "required": [
+        "intervention_id",
+        "student_id",
+        "action_taken",
+        "intervention_date",
+        "status",
+        "created_at"
+      ],
+      "properties": {
+        "intervention_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "warning_id": {
+          "description": "Note:\nThis is a Foreign Key to `early_warning_alerts.warning_id`.<fk table='early_warning_alerts' column='warning_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "faculty_id": {
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `student_accounts.student_id`.<fk table='student_accounts' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "action_taken": {
+          "format": "text",
+          "type": "string"
+        },
+        "intervention_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "outcome": {
+          "format": "text",
+          "type": "string"
+        },
+        "status": {
+          "default": "Open",
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "scholarship_programs": {
+      "required": [
+        "scholarship_id",
+        "scholarship_name",
+        "status",
+        "created_at",
+        "cutoff_rule",
+        "tie_break_rule",
+        "ranking_basis",
+        "requires_93_maintaining_grade"
+      ],
+      "properties": {
+        "scholarship_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "scholarship_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "requirements": {
+          "format": "text",
+          "type": "string"
+        },
+        "application_form_fields": {
+          "format": "jsonb"
+        },
+        "deadline": {
+          "format": "date",
+          "type": "string"
+        },
+        "status": {
+          "default": "Open",
+          "enum": [
+            "Open",
+            "Closed"
+          ],
+          "format": "public.scholarship_status",
+          "type": "string"
+        },
+        "created_by": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "slots": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "cutoff_rule": {
+          "default": "Top-N by rank_score within available slots",
+          "format": "text",
+          "type": "string"
+        },
+        "tie_break_rule": {
+          "default": "Lower effective annual income, then lower family income per capita, then earlier application date",
+          "format": "text",
+          "type": "string"
+        },
+        "ranking_basis": {
+          "default": "need-based",
+          "description": "need-based (income + family size) or merit-based (GWA/GPA) - ranking criteria follow the program.",
+          "format": "text",
+          "type": "string"
+        },
+        "requires_93_maintaining_grade": {
+          "default": false,
+          "description": "When true, applicants with an active GPA-based early warning below the 93% maintaining-grade percentage cannot apply.",
+          "format": "boolean",
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "student_accounts": {
+      "required": [
+        "student_id",
+        "user_id",
+        "registration_status",
+        "account_status",
+        "created_at"
+      ],
+      "properties": {
+        "student_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "user_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_number": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "last_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "given_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "ext_name": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "middle_name": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "sex": {
+          "enum": [
+            "Male",
+            "Female"
+          ],
+          "format": "public.sex_type",
+          "type": "string"
+        },
+        "birthdate": {
+          "format": "date",
+          "type": "string"
+        },
+        "program_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "year_level": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "registration_status": {
+          "default": "Unverified",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "account_status": {
+          "default": "Active",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "scholarship_approval": {
+      "required": [
+        "approval_id",
+        "application_id",
+        "validation_status"
+      ],
+      "properties": {
+        "approval_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "application_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_applications.application_id`.<fk table='scholarship_applications' column='application_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "approved_by": {
+          "description": "LEGACY combined CHED/Admin id - new rows should use ched_approved_by + validated_by.\n\nNote:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "approval_date": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "approval_status": {
+          "enum": [
+            "Approved",
+            "Not Approved"
+          ],
+          "format": "public.approval_status_type",
+          "type": "string"
+        },
+        "validation_status": {
+          "default": "Not Validated",
+          "enum": [
+            "Validated",
+            "Not Validated"
+          ],
+          "format": "public.validation_status_type",
+          "type": "string"
+        },
+        "ched_approved_by": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "validated_by": {
+          "description": "Note:\nThis is a Foreign Key to `users.user_id`.<fk table='users' column='user_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "ched_approval_date": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "validation_date": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "ched_remarks": {
+          "format": "text",
+          "type": "string"
+        },
+        "validation_remarks": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "scholarship_applications": {
+      "required": [
+        "application_id",
+        "student_id",
+        "scholarship_id",
+        "application_status",
+        "application_date",
+        "needs_manual_review"
+      ],
+      "properties": {
+        "application_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `student_accounts.student_id`.<fk table='student_accounts' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "scholarship_id": {
+          "description": "Note:\nThis is a Foreign Key to `scholarship_programs.scholarship_id`.<fk table='scholarship_programs' column='scholarship_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "application_data": {
+          "format": "jsonb"
+        },
+        "application_status": {
+          "default": "Pending",
+          "enum": [
+            "Pending",
+            "Approved",
+            "Not Approved"
+          ],
+          "format": "public.application_status",
+          "type": "string"
+        },
+        "application_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "remarks": {
+          "format": "text",
+          "type": "string"
+        },
+        "ocr_extracted_income": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ocr_name_match": {
+          "format": "text",
+          "type": "string"
+        },
+        "ocr_confidence": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "ocr_processed_at": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "needs_manual_review": {
+          "default": false,
+          "description": "True when declared income and OCR income differ materially - flag before ranking.",
+          "format": "boolean",
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "support_academic_records": {
+      "required": [
+        "record_id",
+        "student_id",
+        "applicant_type",
+        "created_at"
+      ],
+      "properties": {
+        "record_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `student_accounts.student_id`.<fk table='student_accounts' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "applicant_type": {
+          "enum": [
+            "Freshman",
+            "Alumni"
+          ],
+          "format": "public.applicant_type_enum",
+          "type": "string"
+        },
+        "shs_gwa": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "college_gpa": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "proof_image_path": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "parameters": {
+    "preferParams": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "preferReturn": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferCount": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "count=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferPost": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none",
+        "resolution=ignore-duplicates",
+        "resolution=merge-duplicates"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "select": {
+      "name": "select",
+      "description": "Filtering Columns",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "on_conflict": {
+      "name": "on_conflict",
+      "description": "On Conflict",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "order": {
+      "name": "order",
+      "description": "Ordering",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "range": {
+      "name": "Range",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "rangeUnit": {
+      "name": "Range-Unit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "default": "items",
+      "in": "header",
+      "type": "string"
+    },
+    "offset": {
+      "name": "offset",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "limit": {
+      "name": "limit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.users": {
+      "name": "users",
+      "description": "users",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/users"
+      }
+    },
+    "rowFilter.users.user_id": {
+      "name": "user_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.username": {
+      "name": "username",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.role": {
+      "name": "role",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.email": {
+      "name": "email",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.auth_user_id": {
+      "name": "auth_user_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.support_documents": {
+      "name": "support_documents",
+      "description": "support_documents",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/support_documents"
+      }
+    },
+    "rowFilter.support_documents.document_id": {
+      "name": "document_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.application_id": {
+      "name": "application_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.document_type": {
+      "name": "document_type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.file_path": {
+      "name": "file_path",
+      "description": "Private Supabase Storage object path only - never details. Signed URLs are issued server-side.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.upload_date": {
+      "name": "upload_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.verification_status": {
+      "name": "verification_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.verified_by": {
+      "name": "verified_by",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.verified_at": {
+      "name": "verified_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_documents.notes": {
+      "name": "notes",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.early_warning_alerts": {
+      "name": "early_warning_alerts",
+      "description": "early_warning_alerts",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/early_warning_alerts"
+      }
+    },
+    "rowFilter.early_warning_alerts.warning_id": {
+      "name": "warning_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.gpa": {
+      "name": "gpa",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.average_grade": {
+      "name": "average_grade",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.risk_level": {
+      "name": "risk_level",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.warning_message": {
+      "name": "warning_message",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.warning_date": {
+      "name": "warning_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.grade_source": {
+      "name": "grade_source",
+      "description": "Simulated RIS grades encoded by faculty for all four grading periods (not a posted final grade).",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.grading_period": {
+      "name": "grading_period",
+      "description": "Prelim / Midterm / Semi-final / Final - the first RIS period that fell below 93%.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.projected_final_grade": {
+      "name": "projected_final_grade",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.early_warning_alerts.intervention_status": {
+      "name": "intervention_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.ched_form_input": {
+      "name": "ched_form_input",
+      "description": "ched_form_input",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/ched_form_input"
+      }
+    },
+    "rowFilter.ched_form_input.ched_form_id": {
+      "name": "ched_form_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.application_id": {
+      "name": "application_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.last_name": {
+      "name": "last_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.given_name": {
+      "name": "given_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.ext_name": {
+      "name": "ext_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.middle_name": {
+      "name": "middle_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.sex": {
+      "name": "sex",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.birthdate": {
+      "name": "birthdate",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.complete_program_name": {
+      "name": "complete_program_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.year_level": {
+      "name": "year_level",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.father_name": {
+      "name": "father_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.mother_name": {
+      "name": "mother_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.street_barangay": {
+      "name": "street_barangay",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.zipcode": {
+      "name": "zipcode",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.disability": {
+      "name": "disability",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.contact_number": {
+      "name": "contact_number",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.email_address": {
+      "name": "email_address",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.indigenous_people_group": {
+      "name": "indigenous_people_group",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.income_tax_return": {
+      "name": "income_tax_return",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.annual_income_family": {
+      "name": "annual_income_family",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ched_form_input.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.notifications_announcements": {
+      "name": "notifications_announcements",
+      "description": "notifications_announcements",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/notifications_announcements"
+      }
+    },
+    "rowFilter.notifications_announcements.notification_id": {
+      "name": "notification_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.title": {
+      "name": "title",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.message": {
+      "name": "message",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.notification_type": {
+      "name": "notification_type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.date_sent": {
+      "name": "date_sent",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.user_id": {
+      "name": "user_id",
+      "description": "Recipient user (student, faculty, admin or CHED). student_id is kept only for legacy rows.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.notifications_announcements.recipient_role": {
+      "name": "recipient_role",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.ranking_result": {
+      "name": "ranking_result",
+      "description": "ranking_result",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/ranking_result"
+      }
+    },
+    "rowFilter.ranking_result.ranking_id": {
+      "name": "ranking_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.application_id": {
+      "name": "application_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.priority_score": {
+      "name": "priority_score",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.ranking_position": {
+      "name": "ranking_position",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.prediction_result": {
+      "name": "prediction_result",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.generated_date": {
+      "name": "generated_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.declared_income": {
+      "name": "declared_income",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.ocr_income": {
+      "name": "ocr_income",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.ocr_match_pct": {
+      "name": "ocr_match_pct",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.income_used": {
+      "name": "income_used",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.income_need_pct": {
+      "name": "income_need_pct",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.ocr_match_score": {
+      "name": "ocr_match_score",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.rank_score": {
+      "name": "rank_score",
+      "description": "RF priority + income need + ITR/OCR match",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.itr_status": {
+      "name": "itr_status",
+      "description": "verified | mismatch | unreadable | no_itr",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.details": {
+      "name": "details",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.itr_name": {
+      "name": "itr_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.itr_name_status": {
+      "name": "itr_name_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.model_version": {
+      "name": "model_version",
+      "description": "Model id / version that produced this rank - required for reproducibility.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.program_id": {
+      "name": "program_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.rank_basis": {
+      "name": "rank_basis",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.reviewed_by": {
+      "name": "reviewed_by",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.override_reason": {
+      "name": "override_reason",
+      "description": "Reason a human reviewer moved a candidate away from the model recommendation.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.ranking_result.tie_break_used": {
+      "name": "tie_break_used",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.faculty_interventions": {
+      "name": "faculty_interventions",
+      "description": "faculty_interventions",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/faculty_interventions"
+      }
+    },
+    "rowFilter.faculty_interventions.intervention_id": {
+      "name": "intervention_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.warning_id": {
+      "name": "warning_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.faculty_id": {
+      "name": "faculty_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.action_taken": {
+      "name": "action_taken",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.intervention_date": {
+      "name": "intervention_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.outcome": {
+      "name": "outcome",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.faculty_interventions.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.scholarship_programs": {
+      "name": "scholarship_programs",
+      "description": "scholarship_programs",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/scholarship_programs"
+      }
+    },
+    "rowFilter.scholarship_programs.scholarship_id": {
+      "name": "scholarship_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.scholarship_name": {
+      "name": "scholarship_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.requirements": {
+      "name": "requirements",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.application_form_fields": {
+      "name": "application_form_fields",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.deadline": {
+      "name": "deadline",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.created_by": {
+      "name": "created_by",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.slots": {
+      "name": "slots",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.cutoff_rule": {
+      "name": "cutoff_rule",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.tie_break_rule": {
+      "name": "tie_break_rule",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.ranking_basis": {
+      "name": "ranking_basis",
+      "description": "need-based (income + family size) or merit-based (GWA/GPA) - ranking criteria follow the program.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_programs.requires_93_maintaining_grade": {
+      "name": "requires_93_maintaining_grade",
+      "description": "When true, applicants with an active GPA-based early warning below the 93% maintaining-grade percentage cannot apply.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.student_accounts": {
+      "name": "student_accounts",
+      "description": "student_accounts",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/student_accounts"
+      }
+    },
+    "rowFilter.student_accounts.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.user_id": {
+      "name": "user_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.student_number": {
+      "name": "student_number",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.last_name": {
+      "name": "last_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.given_name": {
+      "name": "given_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.ext_name": {
+      "name": "ext_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.middle_name": {
+      "name": "middle_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.sex": {
+      "name": "sex",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.birthdate": {
+      "name": "birthdate",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.program_name": {
+      "name": "program_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.year_level": {
+      "name": "year_level",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.registration_status": {
+      "name": "registration_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.account_status": {
+      "name": "account_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.student_accounts.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.scholarship_approval": {
+      "name": "scholarship_approval",
+      "description": "scholarship_approval",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/scholarship_approval"
+      }
+    },
+    "rowFilter.scholarship_approval.approval_id": {
+      "name": "approval_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.application_id": {
+      "name": "application_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.approved_by": {
+      "name": "approved_by",
+      "description": "LEGACY combined CHED/Admin id - new rows should use ched_approved_by + validated_by.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.approval_date": {
+      "name": "approval_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.approval_status": {
+      "name": "approval_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.validation_status": {
+      "name": "validation_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.ched_approved_by": {
+      "name": "ched_approved_by",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.validated_by": {
+      "name": "validated_by",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.ched_approval_date": {
+      "name": "ched_approval_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.validation_date": {
+      "name": "validation_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.ched_remarks": {
+      "name": "ched_remarks",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_approval.validation_remarks": {
+      "name": "validation_remarks",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.scholarship_applications": {
+      "name": "scholarship_applications",
+      "description": "scholarship_applications",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/scholarship_applications"
+      }
+    },
+    "rowFilter.scholarship_applications.application_id": {
+      "name": "application_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.scholarship_id": {
+      "name": "scholarship_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.application_data": {
+      "name": "application_data",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.application_status": {
+      "name": "application_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.application_date": {
+      "name": "application_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.remarks": {
+      "name": "remarks",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.ocr_extracted_income": {
+      "name": "ocr_extracted_income",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.ocr_name_match": {
+      "name": "ocr_name_match",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.ocr_confidence": {
+      "name": "ocr_confidence",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.ocr_processed_at": {
+      "name": "ocr_processed_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.scholarship_applications.needs_manual_review": {
+      "name": "needs_manual_review",
+      "description": "True when declared income and OCR income differ materially - flag before ranking.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.support_academic_records": {
+      "name": "support_academic_records",
+      "description": "support_academic_records",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/support_academic_records"
+      }
+    },
+    "rowFilter.support_academic_records.record_id": {
+      "name": "record_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.applicant_type": {
+      "name": "applicant_type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.shs_gwa": {
+      "name": "shs_gwa",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.college_gpa": {
+      "name": "college_gpa",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.proof_image_path": {
+      "name": "proof_image_path",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.support_academic_records.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    }
+  },
+  "externalDocs": {
+    "description": "PostgREST Documentation",
+    "url": "https://postgrest.org/en/v14/references/api.html"
+  }
+}

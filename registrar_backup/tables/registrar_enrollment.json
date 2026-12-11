@@ -1,0 +1,226 @@
+[
+  {
+    "enrollment_id": 59,
+    "student_id": 70,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-22T06:47:54.961778+00:00"
+  },
+  {
+    "enrollment_id": 73,
+    "student_id": 84,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:44:43.485592+00:00"
+  },
+  {
+    "enrollment_id": 74,
+    "student_id": 84,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:45:19.270982+00:00"
+  },
+  {
+    "enrollment_id": 75,
+    "student_id": 84,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:45:42.629463+00:00"
+  },
+  {
+    "enrollment_id": 76,
+    "student_id": 85,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:45:51.010672+00:00"
+  },
+  {
+    "enrollment_id": 77,
+    "student_id": 86,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:01.011739+00:00"
+  },
+  {
+    "enrollment_id": 78,
+    "student_id": 87,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:13.064707+00:00"
+  },
+  {
+    "enrollment_id": 79,
+    "student_id": 88,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:23.263422+00:00"
+  },
+  {
+    "enrollment_id": 80,
+    "student_id": 89,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:32.816726+00:00"
+  },
+  {
+    "enrollment_id": 81,
+    "student_id": 90,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:41.985415+00:00"
+  },
+  {
+    "enrollment_id": 82,
+    "student_id": 91,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:46:51.52924+00:00"
+  },
+  {
+    "enrollment_id": 83,
+    "student_id": 92,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:02.501099+00:00"
+  },
+  {
+    "enrollment_id": 84,
+    "student_id": 93,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:11.739866+00:00"
+  },
+  {
+    "enrollment_id": 85,
+    "student_id": 94,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:22.142316+00:00"
+  },
+  {
+    "enrollment_id": 86,
+    "student_id": 95,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:33.368442+00:00"
+  },
+  {
+    "enrollment_id": 87,
+    "student_id": 96,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:43.899505+00:00"
+  },
+  {
+    "enrollment_id": 88,
+    "student_id": 97,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:47:53.362948+00:00"
+  },
+  {
+    "enrollment_id": 89,
+    "student_id": 98,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:03.47238+00:00"
+  },
+  {
+    "enrollment_id": 90,
+    "student_id": 99,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:13.316717+00:00"
+  },
+  {
+    "enrollment_id": 91,
+    "student_id": 100,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:23.775501+00:00"
+  },
+  {
+    "enrollment_id": 92,
+    "student_id": 101,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:33.822269+00:00"
+  },
+  {
+    "enrollment_id": 93,
+    "student_id": 102,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:44.383614+00:00"
+  },
+  {
+    "enrollment_id": 94,
+    "student_id": 103,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:48:55.837294+00:00"
+  },
+  {
+    "enrollment_id": 95,
+    "student_id": 104,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:49:07.027256+00:00"
+  },
+  {
+    "enrollment_id": 96,
+    "student_id": 105,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:49:16.972331+00:00"
+  },
+  {
+    "enrollment_id": 97,
+    "student_id": 106,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:49:27.633821+00:00"
+  },
+  {
+    "enrollment_id": 98,
+    "student_id": 107,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:49:37.244907+00:00"
+  },
+  {
+    "enrollment_id": 99,
+    "student_id": 108,
+    "academic_year": "2026-2027",
+    "semester": "1st Semester",
+    "enrollment_status": "Enrolled",
+    "created_at": "2026-11-26T10:49:48.169695+00:00"
+  }
+]

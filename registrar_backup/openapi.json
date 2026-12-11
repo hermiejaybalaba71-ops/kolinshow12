@@ -1,0 +1,1519 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "",
+    "title": "standard public schema",
+    "version": "14.18"
+  },
+  "host": "zcnqxuydwagecdvitdva.supabase.co:443",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "produces": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "produces": [
+          "application/openapi+json",
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "summary": "OpenAPI description (this document)",
+        "tags": [
+          "Introspection"
+        ]
+      }
+    },
+    "/registrar_student_gpa": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_subjects"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.weighted_points"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.at_risk"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.maintained"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.computed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.is_projected"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/registrar_student_gpa"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "SIMULATED Registrar - overall GPA across all subjects. The 93% early-warning alert reads this table.",
+        "tags": [
+          "registrar_student_gpa"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.registrar_student_gpa"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "SIMULATED Registrar - overall GPA across all subjects. The 93% early-warning alert reads this table.",
+        "tags": [
+          "registrar_student_gpa"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_subjects"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.weighted_points"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.at_risk"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.maintained"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.computed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.is_projected"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "SIMULATED Registrar - overall GPA across all subjects. The 93% early-warning alert reads this table.",
+        "tags": [
+          "registrar_student_gpa"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_subjects"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.total_units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.weighted_points"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.gpa"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.at_risk"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.maintained"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.computed_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_gpa.is_projected"
+          },
+          {
+            "$ref": "#/parameters/body.registrar_student_gpa"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "SIMULATED Registrar - overall GPA across all subjects. The 93% early-warning alert reads this table.",
+        "tags": [
+          "registrar_student_gpa"
+        ]
+      }
+    },
+    "/registrar_students": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/registrar_students"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "registrar_students"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.registrar_students"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "registrar_students"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_students"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.student_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.given_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.middle_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.ext_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.sex"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.birthdate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.program_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.year_level"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.registration_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_students.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.registrar_students"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_students"
+        ]
+      }
+    },
+    "/registrar_enrollment": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/registrar_enrollment"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "registrar_enrollment"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.registrar_enrollment"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "registrar_enrollment"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_enrollment"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.academic_year"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.semester"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.enrollment_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_enrollment.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.registrar_enrollment"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_enrollment"
+        ]
+      }
+    },
+    "/registrar_student_subjects": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_code"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.encoded_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/registrar_student_subjects"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "registrar_student_subjects"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.registrar_student_subjects"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "registrar_student_subjects"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_code"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.encoded_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_student_subjects"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.student_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_code"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.subject_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.units"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grading_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.grade_source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.registrar_student_subjects.encoded_at"
+          },
+          {
+            "$ref": "#/parameters/body.registrar_student_subjects"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "registrar_student_subjects"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "registrar_student_gpa": {
+      "description": "SIMULATED Registrar - overall GPA across all subjects. The 93% early-warning alert reads this table.",
+      "required": [
+        "gpa_id",
+        "student_id",
+        "total_subjects",
+        "total_units",
+        "weighted_points",
+        "gpa",
+        "percentage",
+        "at_risk",
+        "maintained",
+        "computed_at",
+        "updated_at",
+        "grading_period",
+        "grade_source",
+        "is_projected"
+      ],
+      "properties": {
+        "gpa_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `registrar_students.student_id`.<fk table='registrar_students' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "academic_year": {
+          "format": "text",
+          "type": "string"
+        },
+        "semester": {
+          "format": "text",
+          "type": "string"
+        },
+        "total_subjects": {
+          "default": 0,
+          "format": "int32",
+          "type": "integer"
+        },
+        "total_units": {
+          "default": 0,
+          "format": "numeric",
+          "type": "number"
+        },
+        "weighted_points": {
+          "default": 0,
+          "format": "numeric",
+          "type": "number"
+        },
+        "gpa": {
+          "default": 0,
+          "format": "numeric",
+          "type": "number"
+        },
+        "percentage": {
+          "default": 0,
+          "format": "numeric",
+          "type": "number"
+        },
+        "at_risk": {
+          "default": false,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "maintained": {
+          "default": true,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "computed_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "grading_period": {
+          "default": "Prelim",
+          "format": "text",
+          "type": "string"
+        },
+        "grade_source": {
+          "default": "Simulated RIS - faculty preliminary encoding",
+          "format": "text",
+          "type": "string"
+        },
+        "is_projected": {
+          "default": true,
+          "description": "True = prelim/midterm projected average used for early warning; not a posted final grade.",
+          "format": "boolean",
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "registrar_students": {
+      "required": [
+        "student_id",
+        "student_number",
+        "last_name",
+        "given_name"
+      ],
+      "properties": {
+        "student_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_number": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "last_name": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "given_name": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "middle_name": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "ext_name": {
+          "format": "character varying",
+          "maxLength": 30,
+          "type": "string"
+        },
+        "sex": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "birthdate": {
+          "format": "date",
+          "type": "string"
+        },
+        "program_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "year_level": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "registration_status": {
+          "default": "Enrolled",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "registrar_enrollment": {
+      "required": [
+        "enrollment_id",
+        "student_id",
+        "academic_year",
+        "semester"
+      ],
+      "properties": {
+        "enrollment_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `registrar_students.student_id`.<fk table='registrar_students' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "academic_year": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "semester": {
+          "format": "character varying",
+          "maxLength": 30,
+          "type": "string"
+        },
+        "enrollment_status": {
+          "default": "Enrolled",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "registrar_student_subjects": {
+      "required": [
+        "subject_id",
+        "student_id",
+        "subject_code",
+        "subject_name",
+        "grading_period",
+        "grade_source",
+        "encoded_at"
+      ],
+      "properties": {
+        "subject_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "student_id": {
+          "description": "Note:\nThis is a Foreign Key to `registrar_students.student_id`.<fk table='registrar_students' column='student_id'/>",
+          "format": "int64",
+          "type": "integer"
+        },
+        "subject_code": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "subject_name": {
+          "format": "character varying",
+          "maxLength": 150,
+          "type": "string"
+        },
+        "grade": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "units": {
+          "default": 3,
+          "format": "numeric",
+          "type": "number"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "grading_period": {
+          "default": "Prelim",
+          "description": "Prelim / Midterm / Semi-final / Final - the grading period the subject grade belongs to.",
+          "format": "text",
+          "type": "string"
+        },
+        "grade_source": {
+          "default": "Simulated RIS - faculty preliminary encoding",
+          "description": "Simulated RIS grade encoded by faculty. Available at approval so the 93% early warning fires before final grades.",
+          "format": "text",
+          "type": "string"
+        },
+        "encoded_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "parameters": {
+    "preferParams": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "preferReturn": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferCount": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "count=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferPost": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none",
+        "resolution=ignore-duplicates",
+        "resolution=merge-duplicates"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "select": {
+      "name": "select",
+      "description": "Filtering Columns",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "on_conflict": {
+      "name": "on_conflict",
+      "description": "On Conflict",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "order": {
+      "name": "order",
+      "description": "Ordering",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "range": {
+      "name": "Range",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "rangeUnit": {
+      "name": "Range-Unit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "default": "items",
+      "in": "header",
+      "type": "string"
+    },
+    "offset": {
+      "name": "offset",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "limit": {
+      "name": "limit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.registrar_student_gpa": {
+      "name": "registrar_student_gpa",
+      "description": "registrar_student_gpa",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/registrar_student_gpa"
+      }
+    },
+    "rowFilter.registrar_student_gpa.gpa_id": {
+      "name": "gpa_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.academic_year": {
+      "name": "academic_year",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.semester": {
+      "name": "semester",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.total_subjects": {
+      "name": "total_subjects",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.total_units": {
+      "name": "total_units",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.weighted_points": {
+      "name": "weighted_points",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.gpa": {
+      "name": "gpa",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.percentage": {
+      "name": "percentage",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.at_risk": {
+      "name": "at_risk",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.maintained": {
+      "name": "maintained",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.computed_at": {
+      "name": "computed_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.grading_period": {
+      "name": "grading_period",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.grade_source": {
+      "name": "grade_source",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_gpa.is_projected": {
+      "name": "is_projected",
+      "description": "True = prelim/midterm projected average used for early warning; not a posted final grade.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.registrar_students": {
+      "name": "registrar_students",
+      "description": "registrar_students",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/registrar_students"
+      }
+    },
+    "rowFilter.registrar_students.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.student_number": {
+      "name": "student_number",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.last_name": {
+      "name": "last_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.given_name": {
+      "name": "given_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.middle_name": {
+      "name": "middle_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.ext_name": {
+      "name": "ext_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.sex": {
+      "name": "sex",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.birthdate": {
+      "name": "birthdate",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.program_name": {
+      "name": "program_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.year_level": {
+      "name": "year_level",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.registration_status": {
+      "name": "registration_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_students.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.registrar_enrollment": {
+      "name": "registrar_enrollment",
+      "description": "registrar_enrollment",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/registrar_enrollment"
+      }
+    },
+    "rowFilter.registrar_enrollment.enrollment_id": {
+      "name": "enrollment_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_enrollment.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_enrollment.academic_year": {
+      "name": "academic_year",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_enrollment.semester": {
+      "name": "semester",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_enrollment.enrollment_status": {
+      "name": "enrollment_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_enrollment.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.registrar_student_subjects": {
+      "name": "registrar_student_subjects",
+      "description": "registrar_student_subjects",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/registrar_student_subjects"
+      }
+    },
+    "rowFilter.registrar_student_subjects.subject_id": {
+      "name": "subject_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.student_id": {
+      "name": "student_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.subject_code": {
+      "name": "subject_code",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.subject_name": {
+      "name": "subject_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.grade": {
+      "name": "grade",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.units": {
+      "name": "units",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.grading_period": {
+      "name": "grading_period",
+      "description": "Prelim / Midterm / Semi-final / Final - the grading period the subject grade belongs to.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.grade_source": {
+      "name": "grade_source",
+      "description": "Simulated RIS grade encoded by faculty. Available at approval so the 93% early warning fires before final grades.",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.registrar_student_subjects.encoded_at": {
+      "name": "encoded_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    }
+  },
+  "externalDocs": {
+    "description": "PostgREST Documentation",
+    "url": "https://postgrest.org/en/v14/references/api.html"
+  }
+}
