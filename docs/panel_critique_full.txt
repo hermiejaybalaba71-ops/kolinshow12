@@ -1,0 +1,183 @@
+Panel Critique
+Study: Intelligent Scholarship Application, Ranking, and Early-Warning Monitoring System for HEIs
+Group: Magbaril & Balaba
+Proponents (as listed in the paper): Hermie Jay J. Balaba and Eves Mark Magbaril
+Defense Schedule: Mon, 23 Nov, 1:00 PM - 2:30 PM
+Program: Bachelor of Science in Information Technology
+General Observation
+Kumpleto ug organized ang paper. Naay abstract nga naay actual results, klaro ang modules, naay unit/integration/UAT testing tables, ug honest ang scope (simulated RIS, simulated CHED, synthetic ITR). Strength pud ang paggamit sa PSA FIES isip training data kay walay digitized income records ang SPC, ug ang 80/20 split nga gi-describe sa Ch3.
+Pero naa'y duha ka dako nga isyu sa AI/ML:
+1.	Ang Random Forest kay usa ra ka feature (Total Annual Family Income). Ang label kay gikan sa per capita income decile. So ang model kay mo-learn lang og income threshold, ug ang "ranking" kay halos pag-sort lang sa income. Dili makita ang value sa ML.
+2.	Gi-ingon sa Ch3 nga gi-evaluate ang model (accuracy, precision, recall, F1, confusion matrix), pero walay results sa Chapter 4.
+Sa Chapter 3 diagrams ug data dictionary: ang Faculty interventions kay walay table, ang notifications kay para sa students ra bisan ang faculty pud makadawat og alerts, ug ang Ranking_result kay walay model_version. Naa pud guidance personnel sa Admin DFD nga dili actor.
+Dugang nga nakit-an: walay rule kung pila ang makadawat (slots o cut-off), ang ranking kay parehas para sa tanang scholarship programs bisan lahi ang criteria, ug ang early warning kay mo-trigger ra human na ma-post ang grade, so dili kaayo "early."
+Sa last review: walay alternative para sa students nga walay ITR (non-filers, informal workers, 4Ps), nga kasagaran mao ang pinaka-nanginahanglan. Dili klaro kung asa gikan ang grades sa early warning (RIS o faculty encoding). Ang ISO items bahin sa ranking ug CHED functions kay gi-rate sa students nga walay access niini.
+Title Page / Abstract
+•	Ang title sa title page kay "...Monitoring System HEIs." Kulang og "for." I-check pud ang date (January 2026).
+•	Maayo ang abstract. Naa ang respondents, instrument, ug means. Pero walay mention sa RF performance ug OCR accuracy. I-add kung ma-report na.
+•	Ang "93% maintaining grade" kay i-klaro kung percentage-based ba gyud ang grading sa SPC (sa screenshots, "Academic average of 67.3%").
+Chapter 1
+Background of the Study
+•	Strength: naay local evidence (1,800 CHED-approved records nga pending manual validation; ~1 week per scholar). Maayo kaayo ni.
+•	Future tense pa ("The system will enable..."). I-update.
+Objectives of the Study
+•	Objective 1 nagsugod sa "An Intelligent Scholarship... will be developed." I-rephrase as "To develop..."
+•	Ang 1.d.ii (CHED Personnel Module) kay "The administrator will review scholarship applications..." Sayop ang actor. CHED reviewer dapat.
+•	Walay objective para i-evaluate ang RF ug ang OCR. Since "Intelligent" ug "Ranking" ang title, i-add (e.g., accuracy, precision, recall, F1 sa RF; OCR extraction accuracy).
+•	Objective 2: ISO 25010 from the point of view sa IT experts, administrators, faculty, ug students. Ok, pero 1 ra ang IT expert ug 1 ra ang faculty.
+Scope and Limitations
+•	Klaro ug honest. Maayo.
+•	Gi-ingon nga ma-access sa mobile browser, pero sa Ch5 recommendation (e): "Consider a mobile-friendly version." Dili tugma.
+•	Limitation (d): ang Scholarship Admin Coordinator ang nag-simulate sa CHED reviewer. I-klaro kung same person ba sila sa "school administrator" respondent. Kung oo, 24 ra ang unique respondents.
+Chapter 2
+•	Relevant ang studies (scholarship DSS, ML scholarship prediction, early warning systems).
+•	Pre-2021: Hu et al. (2014), Liz-Domínguez et al. (2019), Mitchell (1997).
+Chapter 3
+Random Forest
+•	Usa ra ka input feature (TOINC). Ang Random Forest sa usa ka feature kay mo-learn lang og cut-off sa income. Dili na kinahanglan og ML para ani; pwede na ang simple nga income threshold o sorting.
+•	Dili tugma ang feature ug label: ang label kay base sa per capita income decile (NPCINC), pero ang feature kay total family income ra. Walay family size sa model, bisan naa ang "Family Size" field sa application form (sa screenshot: "Number of people supported by this income (used for per-capita income)"). I-apil ang family size.
+•	Ang ranking kay financial need ra. Ang GWA/GPA kay naa sa inputs (IPO), pero wala sa model. I-explain kung nganong dili apil, o i-add.
+•	Ang PSA FIES "2025 Public Use File": i-verify ang year ug edition, ug i-cite ang specific nga dataset (dili lang ang general PSA FIES page).
+•	Gi-describe nga gi-evaluate ang model sa 1,995 test records, pero walay results sa Ch4.
+•	Unsa kung walay ITR ang pamilya? Daghang kabus nga pamilya ang dili mo-file og ITR (minimum wage earners, informal workers, farmers, mangingisda, 4Ps). Walay alternative sa paper (e.g., BIR Certificate of No Income o Tax Exemption, Barangay Certificate of Indigency, 4Ps ID, o DSWD Listahanan). Kung ITR ra ang dawaton, ang pinaka-nanginahanglan kay basin dili maka-apply o ma-ubos ang ranking. I-add ang alternative documents ug unsaon pag-verify sa income kung walay ITR.
+OCR
+•	Walay measure sa OCR accuracy (pila ka ITR ang sakto ang na-extract nga income ug name). Ang Table 24 (ERR-02) nag-ingon nga nasayop ang OCR sa low-resolution images. I-test ug i-report.
+Diagrams and Data Dictionary (Use Case, Context Diagram, DFDs, ERD)
+•	Faculty interventions walay data store o table. Sa Faculty DFD, ang process 3.0 Intervention to Students kay naay flow nga "Send Support to Students" ug "Data Stored," ug naa ang Faculty Interventions Screen (Figure 32). Pero walay interventions table sa data dictionary (Tables 7–17). Asa i-store ang intervention, kinsa nag-send, ug unsa ang resulta?
+•	Notifications para sa students ra. Ang NOTIFICATIONS_ANNOUNCEMENTS table (Table 14) kay naay student_id ra. Pero ang faculty kay mo-dawat og early-warning alerts, ug ang admin ug CHED kay naay notifications pud sa DFD. Gamita ang user_id imbes student_id.
+•	Early warning kay rule-based. Sa Faculty DFD, ang alert kay base sa minimum maintaining grade nga 93%. Rule ni, dili ML. Okay ra ni, pero i-state klaro sa Ch3 nga ang early warning kay rule-based ug ang Random Forest kay para sa ranking ra.
+•	RF input naa sa CHED_FORM_INPUT. Ang annual_income_family (input sa Random Forest) kay naa sa CHED_FORM_INPUT (D9), pero ang CHED DFD nag-ingon nga ang CHED staff ang mo-store sa D9, ug ang Student DFD pud mo-write sa D9. I-klaro kinsa ang mo-fill ani nga form. Ang SCHOLARSHIP_APPLICATIONS.application_data kay LONGTEXT (JSON), so ang ubang form answers kay dili structured.
+•	Ranking_result (Table 11) kay naay priority_score, ranking_position, ug prediction_result. Walay model_version ug walay field kung gi-review o gi-override sa CHED o admin ang rank.
+•	Approval sa duha ka actor: ang Admin DFD (7.0 Scholarships Approval List/Validate) ug ang CHED DFD (4.0 Scholarships Approval List) kay parehong mo-approve. Ang SCHOLARSHIP_APPROVAL kay usa ra ka approved_by ("CHED/Admin ID"). I-bulag ang CHED approval ug ang admin validation (e.g., ched_approved_by, validated_by).
+•	"Guidance personnel" kay gi-mention sa Admin DFD (2.0 Create Account), pero dili actor sa Use Case ug walay role sa USERS table (Admin, Student, Faculty, CHED ra). Tangtangon o i-add.
+•	Figure 6 "Data Flow Diagram (Level 0)" ug Figure 5 Context Diagram: sa standard nga DFD, ang Context Diagram mao ang Level 0. I-rename ang Figure 6 isip Level 1, o i-explain ang difference.
+•	Storage buckets (SB Import File Scholarship, SB Import File Approved) kay naa sa Admin DFD pero walay table o reference sa data dictionary.
+•	OCR output walay storage. Ang screenshot kay naay "ITR OCR Income" column, pero sa data dictionary, walay fields para sa ocr_extracted_income, ocr_name_match, ocr_confidence, o kanus-a gi-process. Ang income_tax_return (Table 16) kay VARCHAR(255) nga "ITR file/path or details." Path ba o details? Dili pwede duha sa usa ka field.
+•	Asa naka-store ang ITR ug documents? Naa ang file_path (Table 17) ug proof_image_path, pero wala gi-specify ang storage (Supabase Storage bucket? public o private?). Ang ITR kay sensitive financial data. Kinahanglan private bucket, signed URLs, ug access para sa authorized users ra.
+•	ITR format: image ra ba? Unsa kung PDF o multiple pages (ang BIR 1701-MS kay multi-page)? Unsa ang file size limit? Unsa ang mahitabo kung malabo ang photo (ERR-02)? I-reject ba o i-flag para sa manual review?
+•	Document types: ang SUPPORT_DOCUMENTS ENUM kay COR, Valid ID, Signature Form ra. Ang ITR kay bulag (naa sa SUPPORT_ACADEMIC_RECORDS). Ibalhin ang ITR sa SUPPORT_DOCUMENTS para consistent ang handling (storage, verification status, reviewer).
+•	Retention: unsa kadugay i-keep ang ITR ug documents human sa scholarship period? I-state ang retention ug disposal (RA 10173).
+•	FastAPI o Flask? Ang Ch3 kay "FastAPI/Flask" sa daghang parte. Pili og usa. Asa i-store ang pre-trained RF model file ug unsaon pag-load? Kanus-a i-retrain kung naay bag-ong PSA FIES release?
+Ranking Decision, Program Criteria, and Early Warning
+•	Ang RF ranking kay parehas ra sa pag-sort sa income. Usa ra ka feature (TOINC), so ang mas ubos ang income kay mas taas ang probability nga "priority." Ang resulta kay parehas ra sa pag-sort sa applicants base sa income (ascending). I-explain unsa ang nadugang sa RF kumpara sa simple nga sort o sa PSA decile rule.
+•	Walay rule kung pila ang makadawat. Walay slots, quota, o cut-off sa paper. Ang tanan ba nga "priority" kay ma-approve? O top-N base sa budget o slots nga gihatag sa CHED? Unsa ang mahitabo sa ties (parehas og income)?
+•	Parehas nga ranking sa tanang programs. Ang ranking kay financial need ra. Pero lahi-lahi ang criteria sa scholarship programs: ang uban kay merit-based (grades), ang uban kay need-based. Kung academic scholarship, dili angay nga income ra ang basis. I-link ang ranking criteria sa program (e.g., need-based programs: income ug family size; merit-based: GWA).
+•	Kinsa ang final nga mo-decide? Ang system mo-rank, ang admin mo-validate, ug ang CHED mo-approve. I-state klaro nga ang ranking kay recommendation ra, ug ang final nga listahan kay gi-approve sa tawo (admin ug CHED), nga naay reason kung lahi sa ranking.
+•	Early warning dili kaayo "early." Ang alert kay mo-trigger kung ang grade kay ubos na sa 93%. Pasabot, naa na ang problema sa dili pa ma-alert. Kung final grade ang gigamit, huli na para sa intervention. I-klaro kung prelim o midterm grades ba ang gigamit. Ang Ch2 kay naay "Academic Risk Prediction", pero ang system kay rule ra, walay prediction. I-align ang claim.
+•	Basis sa 93%: asa gikan ang 93% nga maintaining grade (CHED program guidelines o SPC policy)? I-cite.
+Respondents and Sampling
+•	Slovin: 44 sa 50, pero 25 ra ang actual. Gi-acknowledge ninyo. Maayo nga honest. Pero gisagol ang Slovin ug purposive. Kung purposive, dili na kinahanglan ang Slovin.
+•	Inclusion criterion: "Must have participated in the development, testing, or evaluation of the system." Ang mga nag-develop kay dili angay nga respondents. Basin bias. I-revise.
+•	Students nag-rate sa features nga wala nila magamit. Ang 21 students kay nag-rate sa "The machine learning (Random Forest) ranking produces an appropriate... ranked list" ug sa admin, faculty, ug CHED modules, bisan ang students kay walay access sa ranking ug sa admin pages. Himoa nga role-specific ang items o i-report per role.
+Research Instrument
+•	Nagkasumpaki: "adopted survey questionnaire" (Section 3.5) ug "researcher-made survey questionnaire" (sunod nga paragraph). Pili og usa.
+•	Walay expert validation o Cronbach's alpha. I-add kay researcher-made.
+•	ISO/IEC 25010:2011 ang gigamit. Naa na'y 2023 version. I-consider o i-justify.
+Chapter 4
+Text and Results
+•	Maayo ang testing tables (unit, integration, UAT, errors resolved).
+•	ISO results: tanan "Agree." Ang security (3.92) ug Data Privacy Act compliance (3.76) ang pinakaubos. Importante ni kay ITR ug grades ang gina-handle sa system.
+•	Walay RF results (accuracy, precision, recall, F1, confusion matrix).
+•	Walay OCR accuracy.
+•	21 sa 25 kay students (84%). Ang admin-side features (ranking, approvals, CHED review) kay 2–3 ka tawo ra ang nag-rate.
+•	Asa gikan ang grades sa early warning? Sa Ch3, ang academic records kay gikan sa simulated Registrar Information System. Pero sa UAT-03, ang faculty ang mo-"encode of grades," ug ang ERR-03 kay bahin sa "grades encoded in bulk." Kinsa gyud ang mo-input sa grades? I-align ang DFD, objectives, ug testing.
+•	ERR-05: "The ranked list was not refreshed after new applications were approved." Ang ranking kay dapat una sa approval. Nganong mag-recalculate human sa approval? I-klaro ang sequence.
+•	Performance items walay actual measurement. Ang "OCR processing... within a reasonable time" (4.16) ug "handles multiple users at the same time" (4.00) kay perception ra. Walay response time o load testing. I-measure (e.g., average OCR time per ITR).
+•	Gamay nga computation issues: ang 3.83 (early-warning timeliness) kay dili mahimo sa 25 respondents (ang means kay multiples sa 0.04), so basin 24 ra ang nag-answer. I-explain. Ang average sa Usability kay 4.04 (dili 4.03) ug ang Performance Efficiency kay 4.03 (dili 4.02) base sa item means.
+Screenshot Check vs. Objective 1
+Objective 1 Module	Screenshot	Obserbasyon
+a. Student Module	Oo	Figures 12–20. Kumpleto. Ang early-warning alert (student view) kay "No alerts." I-add ang screenshot nga naay alert.
+b. Admin Module	Oo	Figures 21–29
+b.v / e.ii ML Ranking (RF)	Oo, pero naay isyu	Figures 26, 36. (1) Ang Rank 1 kay naay declared income ₱25,000 pero ITR OCR income ₱180,500 ("differs from declared"). Dako kaayo ang kalainan pero rank 1 gihapon. (2) Ang same student kay Rank 1 ug Rank 2 kay nag-apply sa duha ka programs. (3) Ang program names kay "test program" ug "Test Scholar Prog."
+e.iii OCR-based ITR reading	Partial	Naa ang ITR upload ug "ITR OCR Income" column, pero walay screenshot sa OCR output mismo (name match, extracted income).
+c. Faculty Module / e.iv Early-warning	Oo	Figures 30–33. Naa ang alerts ug "Send intervention."
+d. CHED Personnel Module	Oo	Figures 34–37
+e.i Validation via simulated RIS	Oo	Figures 23, 27
+
+Uban pa:
+•	Ang names sa test accounts kay murag tinuod nga SPC students (e.g., Agbonisa, Nadayag). Gamit og dummy names o i-anonymize.
+•	Admin dashboard: 21 students pero 45 pending applications ug 1 approved scholar. I-explain o gamita ang consistent nga test data.
+Summary: Na-meet ang development side sa Objective 1. Pero ang RF ranking ug OCR kay walay validation, ug ang screenshot sa ranking nagpakita og isyu: dako nga income mismatch pero rank 1 gihapon, ug duplicate nga student sa ranking.
+Chapter 5
+•	Organized ug naka-base sa lowest-rated indicators ang recommendations. Maayo.
+•	Ang Conclusion 1 nag-ingon nga na-achieve ang Objective 1 "with... machine learning ranking." Pero walay ebidensya nga accurate ang ranking. I-qualify.
+•	Recommendation (e) "mobile-friendly version" kay supak sa scope nga mobile browser accessible na.
+•	Ang recommendation sa future researchers (b) "compare RF with other algorithms" kay maayo, pero una sa tanan, i-report sa ang RF results karon.
+References
+•	Kasagaran 2022–2025 ug relevant. Maayo.
+•	Typo: Mitchell (1997) "Mac hine learning."
+•	Ang PSA (2025) kay general webpage ra. I-cite ang specific nga FIES PUF dataset.
+•	ISO/IEC 25010:2011. I-consider ang 2023 version.
+Sources Older than 2021 (to be replaced; theories excluded)
+Citation	Year	Asa nakita
+Hu et al.	2014	Early warning systems
+Liz-Domínguez et al.	2019	Early warning systems
+Mitchell	1997	Machine learning definition
+Richey & Klein	2007	Research design (pwede i-retain isip foundational, pero i-pair og recent source)
+ISO/IEC 25010	2011	Instrument (naa na'y 2023 version)
+
+Alignment Check (Objectives → Chapter 3 → Chapter 4)
+Objective	Naa sa Ch3?	Na-meet sa Ch4?
+1. Develop system (Student, Admin, Faculty, CHED, Core)	Oo	Oo
+RF ranking performance	Oo (method ug metrics described)	Wala (walay results)
+OCR accuracy	Wala	Wala
+Early-warning monitoring	Oo	Oo
+2. ISO 25010 (5 characteristics)	Oo	Oo (25 respondents)
+Faculty intervention (Figure 32)	Walay table sa data dictionary	Naa sa screenshot
+Notifications sa faculty, admin, CHED	student_id ra sa table	Naa sa screenshots
+Pila ang makadawat (slots o cut-off)	Walay rule	Ranked list ra
+Early warning	"Academic Risk Prediction" sa Ch2	Rule ra (grade < 93%), human sa grade posting
+OCR output storage	Walay fields (extracted income, name match, confidence)	Naa ang "ITR OCR Income" sa screenshot
+ITR storage ug privacy	Walay bucket, access, o retention	Naa ang upload
+Applicants nga walay ITR	Walay alternative	ITR upload ra
+Source sa grades (early warning)	Simulated RIS	Faculty encoding sa UAT-03 ug ERR-03
+
+Summary of What Is Missing
+•	RF evaluation results (accuracy, precision, recall, F1, confusion matrix)
+•	Objective para sa RF ug OCR evaluation
+•	Family size (ug possibly GWA/GPA) sa model
+•	OCR accuracy test
+•	Handling sa declared vs. OCR income mismatch ug duplicate ranking
+•	Consistent nga instrument description ug validation
+•	Clean test data (dummy names, realistic program names)
+•	Corrected title ug objective wording
+•	Interventions table para sa Faculty 3.0
+•	user_id sa Notifications imbes student_id
+•	model_version ug review/override fields sa Ranking_result; bulag nga CHED approval ug admin validation
+•	Klaro kinsa mo-fill sa CHED_FORM_INPUT; tangtangon ang guidance personnel o i-add isip actor
+•	Rule sa slots, cut-off, ug ties sa ranking
+•	Ranking criteria per scholarship program (need-based vs. merit-based)
+•	Timing sa early warning (prelim o midterm grades) ug basis sa 93%
+•	OCR output fields ug klaro nga income_tax_return field (path lang)
+•	Private storage, access control, file format o size limits, ug retention sa ITR ug documents
+•	Usa ka backend framework (FastAPI o Flask) ug model file storage o retraining
+•	Alternative documents ug income verification para sa walay ITR
+•	Klaro nga source sa grades (RIS o faculty) para sa early warning
+•	Role-specific nga ISO items; tangtangon ang developers isip respondents
+•	Actual measurement sa OCR time ug concurrent users; check sa means
+Suggestions for Improvement
+1.	I-report ang RF results sa Chapter 4 gamit ang inyong 1,995 test records: accuracy, precision, recall, F1, ug confusion matrix. Nabuhat na ninyo ang split; i-table na lang.
+2.	I-add ang family size isip feature (naa na sa form) para mo-match sa per capita label. I-compare ang performance sa income-only vs. income + family size. Kini ang mopakita nga naay value ang ML.
+3.	I-test ang OCR: pila ka sample ITRs ang sakto ang na-extract nga name ug income (e.g., 20–30 synthetic ITRs). I-report ang accuracy.
+4.	I-handle ang income mismatch: kung dako ang kalainan sa declared ug OCR income, i-flag para sa manual review ug dili i-rank dayon. I-explain sa Ch4 asa nga value ang gigamit sa ranking.
+5.	I-add ang INTERVENTIONS table (intervention_id, warning_id, faculty_id, student_id, action_taken, date, outcome) ug i-link sa Faculty DFD 3.0.
+6.	I-revise ang Notifications table para mogamit og user_id, para ang faculty, admin, ug CHED makadawat pud.
+7.	I-add sa Ranking_result ang model_version ug reviewed_by/override_reason, ug i-bulag ang CHED approval ug admin validation sa SCHOLARSHIP_APPROVAL.
+8.	I-klaro sa DFDs kinsa ang mo-fill sa CHED_FORM_INPUT, i-rename ang Figure 6 isip Level 1 DFD, ug tangtangon ang guidance personnel kung dili actor.
+9.	I-rank per program o i-group by student para dili mag-doble ang same applicant sa ranking list.
+10.	I-add ang OCR result fields (ocr_extracted_income, ocr_name_match, ocr_confidence, processed_at, needs_manual_review) ug himoa nga file path ra ang income_tax_return. Ibalhin ang ITR sa SUPPORT_DOCUMENTS.
+11.	I-add ang alternative sa ITR: BIR Certificate of No Income o Tax Exemption, Certificate of Indigency, o 4Ps ID, nga naay manual verification, aron dili ma-exclude ang pinaka-nanginahanglan.
+12.	I-klaro ang source sa grades (RIS o faculty encoding) sa DFD ug objectives, ug ang sequence sa ranking ug approval (ERR-05).
+13.	I-revise ang evaluation: role-specific nga items, tangtangon ang developers sa respondents, i-measure ang OCR time ug concurrent users, ug i-check ang means (3.83 ug ang averages).
+14.	I-secure ang documents: private bucket, signed URLs, role-based access, file format ug size limits (apil PDF ug multi-page ITR), ug retention ug disposal policy.
+15.	Pili og usa ka backend (FastAPI o Flask) ug i-describe asa i-store ug unsaon pag-load ang RF model file, ug kanus-a i-retrain.
+16.	I-define ang rule sa pagpili: slots o budget gikan sa CHED, cut-off (top-N o tanan nga priority), ug tie-breaking. I-state nga ang ranking kay recommendation ug ang final list kay i-approve sa admin ug CHED, nga naay reason kung lahi.
+17.	I-link ang ranking criteria sa program: need-based (income ug family size) ug merit-based (GWA). I-compare ang RF sa simple income sort aron makita ang nadugang sa ML.
+18.	Himoa nga tinuod nga "early" ang warning: gamita ang prelim o midterm grades, i-cite ang basis sa 93%, ug i-revise ang "Academic Risk Prediction" claim kung rule-based ra.
+19.	I-add ang evaluation objective para sa RF ug OCR sa Chapter 1.
+20.	I-fix ang instrument description (adopted o researcher-made) ug i-run ang Cronbach's alpha.
+21.	I-klaro ang respondents: same person ba ang admin ug simulated CHED reviewer? Kung oo, i-state.
+22.	I-clear ang test data: dummy names, realistic program names, ug consistent counts sa dashboard.
+23.	I-fix ang wording: title ("for HEIs"), Objective 1 ("To develop..."), ug actor sa 1.d.ii.
+24.	I-align ang Chapter 5 sa scope (mobile browser) ug i-qualify ang conclusion bahin sa ML ranking.
+25.	Ilisi ang pre-2021 sources og recent early-warning studies ug i-fix ang Mitchell typo.
